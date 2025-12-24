@@ -1,0 +1,16 @@
+name: hotel_web
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - fastapi
+  - uvicorn
+  - pydantic
+  - requests
+  - tqdm
+  - jieba
+  - snownlp
+  - matplotlib
+  - wordcloud
+  - numpy

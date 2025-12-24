@@ -1,0 +1,2364 @@
+{
+  "cityId": 1,
+  "cityName": "北京",
+  "fetchTime": "2025-12-25 01:37:41",
+  "totalHotels": 124,
+  "hotels": {
+    "85788600": {
+      "hotelId": "85788600",
+      "hotelName": "北京朝阳北路长楹天街亚朵酒店",
+      "hotelNameEn": "Atour Hotel (Changying Tianjie), Chaoyang North Road, Beijing",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 4317,
+      "address": "管庄路150号院2号楼",
+      "zone": "传媒大学/管庄地区",
+      "positionDesc": "近常营地铁站 · 传媒大学/管庄",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0201x120009siyohdBDF4_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1j12000ccrof31C40B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206g120009a9k6su2A07_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200v1200099zlj7jE2C1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204l120009bqm9qu30D5_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": true
+    },
+    "347426": {
+      "hotelId": "347426",
+      "hotelName": "北京东方君悦大酒店",
+      "hotelNameEn": "Grand Hyatt Beijing at Oriental Plaza",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 8358,
+      "address": "长安街1号东方广场",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近故宫博物院 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2l12000bhwaqg6F7A9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1812000b2yquvxA259_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0v12000b2yp9sj245D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4k12000c54t72l0CEE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02073120009zdhfs63769_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "429203": {
+      "hotelId": "429203",
+      "hotelName": "北京励骏酒店",
+      "hotelNameEn": "Legendale Hotel Beijing",
+      "star": 5,
+      "score": "4.5",
+      "commentCount": 6826,
+      "address": "金宝街92号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近王府井 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/hotel/58000/57589/e18503cbc6d845638aab2cb8beb4fce8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202x120008esislz9C6F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02030120008esiwu192C2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0225u12000cho5qroF564_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/hotel/58000/57589/5062a9062eb74923b86cf94b745123a7_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "429158": {
+      "hotelId": "429158",
+      "hotelName": "北京贵宾楼饭店",
+      "hotelNameEn": "Grand Hotel Beijing(the Forbidden City，Tiananmen)",
+      "star": 5,
+      "score": "4.8",
+      "commentCount": 4872,
+      "address": "东长安街35号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近天安门广场 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc7012000df1oge08171_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3012000df1cw3y49F0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6m12000df3twrg2590_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02054120008jayjba2B9C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203u120009nmxn5q23A4_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "115335303": {
+      "hotelId": "115335303",
+      "hotelName": "北京天坛左安门亚朵酒店",
+      "hotelNameEn": "Atour Hotel Zuo'anmen, Temple of Heaven",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 2363,
+      "address": "左安门内大街2号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天坛东门地铁站 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3j12000cs3zb779ADD_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6i12000cs435t36D06_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5s12000cs40l2299A2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3212000cs463jhD709_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1z12000cs42lma4D5A_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "3451948": {
+      "hotelId": "3451948",
+      "hotelName": "全季酒店(北京西站丽泽商务区店)",
+      "hotelNameEn": "JI Hotel (Beijing West Railway Station Lize Business District)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 1660,
+      "address": "太平桥路17号",
+      "zone": "北京西站/丽泽商务区",
+      "positionDesc": "近北京马连道茶城 · 北京西站/丽泽商务区",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc4a12000h3uavjl36BB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201t1200082hvomq194D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/020691200082hvvudA3E9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02009120008a7g5hyA7E2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201t1200082igbs6A645_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": true
+    },
+    "429531": {
+      "hotelId": "429531",
+      "hotelName": "北京新世界中心同派酒店",
+      "hotelNameEn": "Beijing New World Centre Tongpai Hotel",
+      "star": 4,
+      "score": "4.5",
+      "commentCount": 6683,
+      "address": "崇文门外大街3-18号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近崇文门地铁站 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0203r120009l1d1cjDAB2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200112000938n6zoD123_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5z12000bnv8safE93A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202x120008dr302k6C53_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206w120008dr3asn29FA_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "119548901": {
+      "hotelId": "119548901",
+      "hotelName": "喆啡酒店(北京望京地铁站望京SOHO店)",
+      "hotelNameEn": "James Joyce Coffetel Hotel (Beijing Wangjing Subway Station Wangjing soho)",
+      "star": 3,
+      "score": "4.7",
+      "commentCount": 4231,
+      "address": "南湖中园130号楼",
+      "zone": "望京/酒仙桥/798地区",
+      "positionDesc": "近望京SOHO · 望京/酒仙桥/798",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6712000e0yxxzm4605_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6j12000dwvsgs6DE9F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1m12000dwycgpjF4DD_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3q12000dwvksh7B117_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2d12000eirfec14E04_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "125305048": {
+      "hotelId": "125305048",
+      "hotelName": "麗枫酒店(北京西站丽泽商务区店)",
+      "hotelNameEn": "LAVANDE HOTEL (Beijing West Railway Station LiZe Business Area)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 3209,
+      "address": "西三环南路6号",
+      "zone": "北京西站/丽泽商务区",
+      "positionDesc": "近北京西站 · 北京西站/丽泽商务区",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2612000ik3mr5p6C07_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5s12000k426mn01E31_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6o12000k41xr5t8E17_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5j12000k42bcz7C301_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5i12000ldtqrkl53E0_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "375511": {
+      "hotelId": "375511",
+      "hotelName": "北京万达文华酒店",
+      "hotelNameEn": "Beijing Wanda Vista Hotel",
+      "star": 5,
+      "score": "4.8",
+      "commentCount": 9578,
+      "address": "建国路93号万达广场C座",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近国贸CBD · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc1312000h1s2zu30DE4_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1f12000ax9046l26C1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2912000ax904cn4FEA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0226t120008f5smjh4CFC_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0226d120008f5sn2nE6AE_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "120273174": {
+      "hotelId": "120273174",
+      "hotelName": "全季酒店(北京石景山古城地铁站店)",
+      "hotelNameEn": "JI Hotel (Beijing Shijingshan Gucheng Subway Station)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 527,
+      "address": "古城大街53号",
+      "zone": "公主坟/五棵松/石景山游乐园地区",
+      "positionDesc": "近古城地铁站 · 公主坟/五棵松/石景山游乐园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc5o12000en18mzmF75F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1412000en16j5rC6CE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4212000en147f8EDF7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1c12000en1benzF7D5_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5f12000en1ahs98416_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": true
+    },
+    "9627725": {
+      "hotelId": "9627725",
+      "hotelName": "北京前门桔子水晶酒店",
+      "hotelNameEn": "Crystal Orange Beijing Qianmen",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 5583,
+      "address": "香厂路41号1幢、2幢",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近前门大街 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/20011e000001g16k1F9AE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200c16000000yxqu206A3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200s0j000000akyk2A238_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2212000fdwamph2EA2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200k1e000001fsfx3F1E1_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1193234": {
+      "hotelId": "1193234",
+      "hotelName": "全季酒店(北京南站角门东地铁站店)",
+      "hotelNameEn": "JI Hotel (Beijing South Railway Station Jiaomen East Subway Station)",
+      "star": 3,
+      "score": "4.6",
+      "commentCount": 1410,
+      "address": "西马场北里甲13号",
+      "zone": "永定门/南站/大红门/南苑地区",
+      "positionDesc": "近角门东地铁站 · 永定门/南站/大红门/南苑",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc4j12000g1dbbgo330B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0a12000g1ctfj1B10E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5b12000g1cwkrqE865_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0226612000a8bzl2cE853_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200h1900000160677E171_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "78221710": {
+      "hotelId": "78221710",
+      "hotelName": "秋果S酒店(北京国家会议中心鸟巢店)",
+      "hotelNameEn": "TRUE GO S Hotel (Beijing National Conference Center Bird's Nest)",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 5068,
+      "address": "慧忠里233号楼",
+      "zone": "鸟巢/奥体中心地区",
+      "positionDesc": "近鸟巢(国家体育场) · 鸟巢/奥体中心",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0204s120008t8hvw62049_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206u120008t8c978F055_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02070120008t8h0l58AEA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200v120008t8iae40289_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02032120008t8iahj9DAC_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "131554016": {
+      "hotelId": "131554016",
+      "hotelName": "北京鸟巢大屯路东地铁站亚朵酒店",
+      "hotelNameEn": "Beijing Bird's Nest Datun Road East Subway Station Yaduo Hotel",
+      "star": 4,
+      "score": "4.9",
+      "commentCount": 545,
+      "address": "大屯里313号",
+      "zone": "鸟巢/奥体中心地区",
+      "positionDesc": "近鸟巢(国家体育场) · 鸟巢/奥体中心",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc7112000napuo089E6B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2012000nakez113FA1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0512000nal5jca9FEE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203912000n21j1s9E553_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5h12000napu5c638A5_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "347422": {
+      "hotelId": "347422",
+      "hotelName": "北京嘉里大酒店",
+      "hotelNameEn": "Kerry Hotel, Beijing",
+      "star": 5,
+      "score": "4.6",
+      "commentCount": 2422,
+      "address": "光华路1号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近金台夕照 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc4i12000ism59ex6A05_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3g12000dks0qxvD6C5_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200u11000000qwxtr4CBE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200t11000000qx0gkAF93_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200h12000000ryk2nE9E1_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": true
+    },
+    "369675": {
+      "hotelId": "369675",
+      "hotelName": "北京国贸大酒店",
+      "hotelNameEn": "China World Summit Wing, Beijing",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 2220,
+      "address": "建国门外大街1号 (前台位于64层)",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近国贸CBD · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc1d12000aqfxblf9541_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200r14000000wlemaD8DC_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200l0n000000ec11e4E24_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20070n000000es89j0FCB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02016120008ij3s6i9462_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "72916826": {
+      "hotelId": "72916826",
+      "hotelName": "喆啡酒店(北京国贸朝阳大悦城四惠地铁站店)",
+      "hotelNameEn": "James Joyce Coffetel",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 3346,
+      "address": "朝阳路慈云寺北里110号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近四惠地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc5k12000ltg738vE3C0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02003120008k10bll2D4D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201k120008k11x0iD9DF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02064120008iisbhi0328_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206b120008k11ecfEB5B_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "70439290": {
+      "hotelId": "70439290",
+      "hotelName": "汉庭酒店(北京三元桥燕莎使馆区店)",
+      "hotelNameEn": "HanTing Hotel (Beijing Sanyuanqiao Yansha Embassy Area)",
+      "star": 2,
+      "score": "4.8",
+      "commentCount": 3975,
+      "address": "东方东路甲11号",
+      "zone": "燕莎/朝阳公园商业区",
+      "positionDesc": "近亮马桥地铁站 · 燕莎/朝阳公园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc0812000qmk15b382FA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201d120008eztvam5D5A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205j120008eztnxcD525_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02051120008ezu5nu08A7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02043120008ezvtuj3203_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "132844538": {
+      "hotelId": "132844538",
+      "hotelName": "全季酒店(北京师范大学西直门店)",
+      "hotelNameEn": "JI Hotel (Beijing Normal University Xizhimen)",
+      "star": 3,
+      "score": "4.9",
+      "commentCount": 80,
+      "address": "文慧园北路今典花园9号楼B座",
+      "zone": "西直门/北京展览馆地区",
+      "positionDesc": "近北京师范大学 · 西直门/北京展览馆",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc4l12000qmd07lbEDD7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2r12000q5pkdvn5CBA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5t12000q5q1p45DD30_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3l12000q5puavoC730_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2u12000q5px4ze5F3C_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "122813819": {
+      "hotelId": "122813819",
+      "hotelName": "全季酒店(北京六道口地铁站店)",
+      "hotelNameEn": "JI Hotel Beijing Liudaokou Metro Station Hotel",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 992,
+      "address": "学清路41号",
+      "zone": "中关村/五道口",
+      "positionDesc": "近中国农业大学(东校区) · 中关村/五道口",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3d12000g24hsmx896A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5f12000g5rsqkh8B37_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5w12000fo50827C5E5_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2i12000g5rpqyyE8B2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3n12000g5rt2mz19F3_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": true
+    },
+    "129961293": {
+      "hotelId": "129961293",
+      "hotelName": "北京天安门故宫漫心府",
+      "hotelNameEn": "Manxin Mansion Beijing Tiananmen Forbidden City",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 975,
+      "address": "智德北巷5号1楼",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近王府井 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc1m12000lw7p48i94DB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1g12000lsv97frEAFE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4812000lsvi699E5FF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203i12000lr3sg59FAA4_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1f12000lt7f9u001EB_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "106542553": {
+      "hotelId": "106542553",
+      "hotelName": "北京大兴国际机场航站楼亚朵S酒店",
+      "hotelNameEn": "Atour S Hotel Beijing Daxing International Airport Terminal",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 3040,
+      "address": "苑景西二路2号院2号楼1楼",
+      "zone": "大兴北京新机场地区",
+      "positionDesc": "近北京大兴国际机场 · 大兴机场",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0206312000aumd7i39B92_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc7212000awky2hq9131_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6412000awkzb6i31A6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1y12000awsktsjBA76_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4i12000awslw2f9F4C_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "72110535": {
+      "hotelId": "72110535",
+      "hotelName": "北京天坛东门亚朵酒店",
+      "hotelNameEn": "Atour Hotel Beijing Tiantan East Gate",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 2318,
+      "address": "法华寺街法华南里25号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天坛公园 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0204k120008lgwka43A9D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202v120008gchlt40562_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204e1200097uyge5B003_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02021120008f6hhynDAEE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02008120008mf2cj01811_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "131551857": {
+      "hotelId": "131551857",
+      "hotelName": "北京国贸CBD建国门亚朵S酒店",
+      "hotelNameEn": "Beijing International Trade CBD Jianguomen Yaduo S Hotel",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 344,
+      "address": "建华南路6号院1号楼",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近永安里地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3812000nnqgdwcBF64_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3a12000nnr3g3k6AAF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0n12000nnr46i2FF3E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3312000nnqiajqABD3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0412000nnz5a7h8586_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "125753290": {
+      "hotelId": "125753290",
+      "hotelName": "漫曲酒店(北京国贸朝阳路店)",
+      "hotelNameEn": "Mannsic Hotel (Beijing Guomao Chaoyang Road Branch)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 562,
+      "address": "朝阳路八里庄西里住邦2000商务中心2号楼东配楼6层",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近四惠地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6112000ilf4umt4DA8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3c12000i14cmfb4A73_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0x12000ipswgdlC39E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5j12000ipsw92s5ED0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2312000ipsjb7i3BFF_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "127053154": {
+      "hotelId": "127053154",
+      "hotelName": "全季酒店(北京门头沟四道桥地铁站店)",
+      "hotelNameEn": "JI Hotel (Beijing Mentougou Sidaoqiao Subway Station)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 293,
+      "address": "银盛北路10号院2号楼",
+      "zone": "门头沟/潭柘寺/妙峰山风景区",
+      "positionDesc": "近四道桥地铁站 · 门头沟/潭柘寺/妙峰山景区",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2b12000ju48w9t664D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203m12000j2jpyp7821D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc7312000j5aqsusB720_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4g12000j3duw1fEA53_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0q12000j3dkbpa5549_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "71677780": {
+      "hotelId": "71677780",
+      "hotelName": "北京国贸合生汇桔子水晶酒店",
+      "hotelNameEn": "Crystal Orange Beijing Guomao Heshenghui",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 3754,
+      "address": "西大望路15号外企大厦D座",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近北京朝阳合生汇 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0200t120008hchzct98CA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02026120008hcoa4h953C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202f120008hcp3ojF994_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02013120008hcmk4b3E34_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02006120008hcl4lq31BB_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "75284135": {
+      "hotelId": "75284135",
+      "hotelName": "北京南锣鼓巷什刹海公园漫心府",
+      "hotelNameEn": "Manxin Mansion Beijing Shichahai Park Nanluoguxiang",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 3668,
+      "address": "南锣鼓巷菊儿胡同33号5幢",
+      "zone": "后海/南锣鼓巷地区",
+      "positionDesc": "近鼓楼 · 后海/南锣鼓巷",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/02055120008vloiwq8947_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200i120008vloiv1E745_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201k120008ntgbn2E944_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02055120008ntg6j6F374_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206c120008o8i341319F_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "78045391": {
+      "hotelId": "78045391",
+      "hotelName": "秋果酒店(北京复兴门中央音乐学院店)",
+      "hotelNameEn": "TRUE GO HOTEL Fuxingmen Central Conservatory of Music Store",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 5354,
+      "address": "莲花池东路丙1号",
+      "zone": "西单/金融街地区",
+      "positionDesc": "近北京西站 · 西单/金融街",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2n12000q2j7k3p300A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4712000c7ddvw5419E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201o120008s9yzfd5F00_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5k12000q2jlv7114B5_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4512000q2jciqu4E56_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "73269892": {
+      "hotelId": "73269892",
+      "hotelName": "麗枫酒店(北京通州环球度假区店)",
+      "hotelNameEn": "Lavande Hotel (Beijing Universal Resort, Tongzhou, Beijing)",
+      "star": 3,
+      "score": "4.7",
+      "commentCount": 10168,
+      "address": "梨园镇群芳南街399号荟萃园小区A座",
+      "zone": "环球影城度假区及周边",
+      "positionDesc": "近万盛东地铁站 · 环球影城及周边",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0203312000esgn80g94D1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203n1200099ly01z0595_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/020641200099maty68D71_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206j1200099m9z0u86DB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/020051200099m9b491AC5_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "129144274": {
+      "hotelId": "129144274",
+      "hotelName": "北京国贸东大桥地铁站亚朵酒店",
+      "hotelNameEn": "Atour Hotel at Dongdaqiao Station, Beijing International Trade Center",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 335,
+      "address": "呼家楼街道景东街关东店28号楼",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近国贸CBD · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6n12000lohu8yo5563_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3612000lmil82iD71C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4w12000lmi8d9mDF81_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2312000loe01jw8958_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5412000lodmoo7A470_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "48583994": {
+      "hotelId": "48583994",
+      "hotelName": "万豪万枫酒店(北京鸟巢国家会议中心店)",
+      "hotelNameEn": "Fairfield by Marriott Olympic Sports center Beijing",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 2727,
+      "address": "安翔路2号1幢",
+      "zone": "鸟巢/奥体中心地区",
+      "positionDesc": "近鸟巢(国家体育场) · 鸟巢/奥体中心",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0223f12000eyhopqc6465_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200b1b000001b1gzo36BF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0220l12000eyhp07qBD12_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0222812000eyhoxk8C6D7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0222m12000eyhoyjbD436_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "110157573": {
+      "hotelId": "110157573",
+      "hotelName": "请晋·乔家大院酒店(北京建国门首都儿研所店)",
+      "hotelNameEn": "QingJin·QiaoJia Courtyard Hotel",
+      "star": 3,
+      "score": "4.6",
+      "commentCount": 1451,
+      "address": "建华南路11号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近北京站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0206712000bizxc8457A6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6b12000bmmrkd37187_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205h12000bpbo60tD730_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202s12000bh0tk26BB65_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201c12000bj01bvu9CCE_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "75437557": {
+      "hotelId": "75437557",
+      "hotelName": "北京鸟巢奥体中心亚朵酒店",
+      "hotelNameEn": "Atour Hotel Yayuncun National Conference Center",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 2456,
+      "address": "北苑路170号3号楼凯旋中心C座",
+      "zone": "鸟巢/奥体中心地区",
+      "positionDesc": "近鸟巢(国家体育场) · 鸟巢/奥体中心",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2712000cv1h2pu7DB3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3112000cv1u5kx86E3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02045120008mjz4mwE52A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02052120008mkbnui1A4E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205b120008mkbz7n0B2C_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "928851": {
+      "hotelId": "928851",
+      "hotelName": "北京丽都皇冠假日酒店",
+      "hotelNameEn": "Crowne Plaza BEIJING LIDO by IHG",
+      "star": 5,
+      "score": "4.8",
+      "commentCount": 6698,
+      "address": "将台路6号",
+      "zone": "望京/酒仙桥/798地区",
+      "positionDesc": "近798艺术区 · 望京/酒仙桥/798",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2x12000g69u4q805F9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205w120008oawbx9257B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201q12000926um9074A4_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200e120004dcrdvu7187_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4s12000ekmv2yr4D84_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "436915": {
+      "hotelId": "436915",
+      "hotelName": "北京天安门王府井漫心酒店",
+      "hotelNameEn": "Manxin Hotel Beijing Tiananmen Wangfujing",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 7121,
+      "address": "东安门大街53号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近王府井 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/200k1a0000018f4s830FB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200q1a0000018cp4y6038_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200k1a0000018flds2C82_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0AD63120008nele5aC949_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200v180000015b9weA629_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "939388": {
+      "hotelId": "939388",
+      "hotelName": "北京国二招宾馆",
+      "hotelNameEn": "Guoerzhao Hotel",
+      "star": 5,
+      "score": "4.8",
+      "commentCount": 5713,
+      "address": "西直门南大街6号南门",
+      "zone": "西直门/北京展览馆地区",
+      "positionDesc": "近北京北站 · 西直门/北京展览馆",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2e12000efbuba1CDA6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2u12000eahiosn41D1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20020y000000lurrs9DAB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20050y000000lq74g8E44_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200u0y000000lnp5jB173_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "111405179": {
+      "hotelId": "111405179",
+      "hotelName": "和风景里四合院酒店(后海恭王府店)",
+      "hotelNameEn": "Hefeng Jingli Hotel (Houhai Gongwangfu Store)",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 2449,
+      "address": "护国寺大院63号",
+      "zone": "后海/南锣鼓巷地区",
+      "positionDesc": "近平安里地铁站 · 后海/南锣鼓巷",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6012000e8h8xbl7062_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2812000eg9n61f9BE2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6z12000c0slc1y3469_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2v12000c0sqibiBA71_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202f12000brqzjktA6BD_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "97268775": {
+      "hotelId": "97268775",
+      "hotelName": "桔子酒店(北京天安门广场大栅栏店)",
+      "hotelNameEn": "Orange Hotel (Beijing Tiananmen Dashilan Branch)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 3123,
+      "address": "大栅栏西街11号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天安门广场 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0203r120009qzxqlu1371_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206q120009t21f4tAB7B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02067120009t219my447E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02069120009prn89x614E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02005120009t21r2t741F_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "375096": {
+      "hotelId": "375096",
+      "hotelName": "北京北辰五洲皇冠国际酒店",
+      "hotelNameEn": "V-Continent Beijing Parkview Wuzhou Hotel",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 5252,
+      "address": "北四环中路8号",
+      "zone": "鸟巢/奥体中心地区",
+      "positionDesc": "近鸟巢(国家体育场) · 鸟巢/奥体中心",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/200l0c00000066faz767E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205a120009pvl70x8918_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02019120008g2lw4p4833_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/fd/hotel/g3/M05/16/25/CggYGlYDn8CAQcrVAAKUvXUZZf0637_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/hotel/20000/19986/8c4f3dfa9bff4bc490d7460e67e59194_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "121013047": {
+      "hotelId": "121013047",
+      "hotelName": "雅斯菲尔酒店(北京团结湖呼家楼地铁站店)",
+      "hotelNameEn": "Beijing Tuanjiehu Hujialou Subway Station Yasfil Hotel",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 2089,
+      "address": "朝阳北路225号京龙大厦一层",
+      "zone": "燕莎/朝阳公园商业区",
+      "positionDesc": "近三里屯 · 燕莎/朝阳公园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc5c12000el87149904F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6d12000el0aywjB807_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3r12000el0aifyBAE9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203e12000ej95thy42E2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202o12000ej967rfAAB2_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "387040": {
+      "hotelId": "387040",
+      "hotelName": "北京金融街丽思卡尔顿酒店",
+      "hotelNameEn": "The Ritz-Carlton Beijing Financial Street",
+      "star": 5,
+      "score": "4.6",
+      "commentCount": 2050,
+      "address": "金融街金城坊东街1号",
+      "zone": "西单/金融街地区",
+      "positionDesc": "近西单商业街 · 西单/金融街",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/02045120009xm66by6283_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200j120009xik4b62D4C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202f12000a29tdqd97D8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200m05000000114ne47ED_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0223s12000ah0syuj77EB_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "78839132": {
+      "hotelId": "78839132",
+      "hotelName": "北京亦庄经济开发区希尔顿欢朋酒店",
+      "hotelNameEn": "Hampton by Hilton Beijing Yizhuang Economic Development Area",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 6092,
+      "address": "中关村科技园嘉创二路甲2号",
+      "zone": "亦庄经济开发区",
+      "positionDesc": "近京东电子竞技中心 · 北京亦庄",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/02026120008v7yxcp31C3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5512000bhymt293061_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4112000bhymhrz59B4_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc7412000bhyk7ozB2A7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0w12000bhykijd174E_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "71678731": {
+      "hotelId": "71678731",
+      "hotelName": "和颐至尚酒店(北京天安门王府井地铁站店)",
+      "hotelNameEn": "Yitel (Beijing TiananmenWangfujing Subway Station)",
+      "star": 3,
+      "score": "4.7",
+      "commentCount": 4973,
+      "address": "王府井大街200号工美大厦一层",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近王府井 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2c12000hragc5l61BD_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206n120008gg3fp70F58_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0225z12000asf8b8g5008_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0224e12000asf7walCF99_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0AD66120008wwq2q0B4CA_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1725911": {
+      "hotelId": "1725911",
+      "hotelName": "北京安贞桔子水晶酒店",
+      "hotelNameEn": "Crystal Orange Beijing Anzhen",
+      "star": 4,
+      "score": "4.9",
+      "commentCount": 4847,
+      "address": "小黄庄北街2号2幢",
+      "zone": "马甸/安贞地区",
+      "positionDesc": "近环球贸易中心 · 马甸/安贞",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0205s120008bewqtpC29F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201n120008b619acBE6C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02070120008b616g419BD_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02054120008b5oeyb7852_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206j120008b5nwpe2205_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "419961": {
+      "hotelId": "419961",
+      "hotelName": "北京饭店诺金-王府井",
+      "hotelNameEn": "Beijing Hotel NUO",
+      "star": 5,
+      "score": "4.4",
+      "commentCount": 3317,
+      "address": "东长安街33号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近天安门广场 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0226412000am2l71kB121_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205c120009dbcekl29D0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201p120008i96ausD765_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203h120009dlgumc9177_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3c12000c98b1abC5C4_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1193186": {
+      "hotelId": "1193186",
+      "hotelName": "北京三里屯太古里亚朵X酒店",
+      "hotelNameEn": "Atour X Hotel Beijing Sanlitun Taikoo Li",
+      "star": 3,
+      "score": "4.7",
+      "commentCount": 2303,
+      "address": "东直门外大街12号",
+      "zone": "三里屯/工体/东直门地区",
+      "positionDesc": "近三里屯 · 三里屯/工体/东直门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc1912000bv7kioj4725_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2o12000bv6g3szF2B0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3g12000bv6g4vo1C5F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3112000bv7qvre77E0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6712000bv7qsgw6178_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "25690248": {
+      "hotelId": "25690248",
+      "hotelName": "北京佳兆业铂域行政公寓",
+      "hotelNameEn": "Orientino Executive Apartments Beijing",
+      "star": 5,
+      "score": "4.8",
+      "commentCount": 3186,
+      "address": "建国路86号佳兆业广场南塔",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近北京SKP · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0203h120009ck7chiF31B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200l0y000000lwk3s541E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02013120009v8a6c06773_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203d120009vba1hfDFAB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204c120009ck7eo64DD8_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "997715": {
+      "hotelId": "997715",
+      "hotelName": "北京粤财JW万豪酒店",
+      "hotelNameEn": "JW Marriott Hotel Beijing Central",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 2302,
+      "address": "宣武门外大街18号",
+      "zone": "西单/金融街地区",
+      "positionDesc": "近大栅栏 · 西单/金融街",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2912000bl74keyC2B2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0221d120009l5wv2cAF5E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02206120009l5wtnpFACF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0221a120009l5wpaqDC5A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0225o12000g4wy9heEAB2_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "122134625": {
+      "hotelId": "122134625",
+      "hotelName": "北京天坛东门龙潭公园亚朵酒店",
+      "hotelNameEn": "Atour Hotel Beijing Tiantan East Gate Longtan Park",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 1476,
+      "address": "东四块玉南街35号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天坛东门地铁站 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2b12000fu5nlzd89AC_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6r12000fu5tl3t8533_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1a12000fu5s4e55E0E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1612000fu5u9dlE05C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2t12000fu651kk8032_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "48611068": {
+      "hotelId": "48611068",
+      "hotelName": "北京三里屯北京站亚朵酒店",
+      "hotelNameEn": "Atour Hotel",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 2818,
+      "address": "朝外头条甲93号",
+      "zone": "三里屯/工体/东直门地区",
+      "positionDesc": "近建国门地铁站 · 三里屯/工体/东直门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3y12000qp6mljpB6D8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200d190000015ibvsC1FE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200e190000015m7gcECA1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0224712000er35ix59EBA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200i1d000001e8f3i08CC_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "25748541": {
+      "hotelId": "25748541",
+      "hotelName": "景里酒店(北京合生汇大郊亭地铁站店)",
+      "hotelNameEn": "Jingli Hotel (Beijing Heshenghui Dajiaoting Subway Station Branch)",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 5513,
+      "address": "东四环中路92号45号楼 (大郊亭桥东南角)",
+      "zone": "欢乐谷游乐区",
+      "positionDesc": "近大郊亭地铁站 · 欢乐谷",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/200n0z000000nngptBF1D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1412000edp7pe43C29_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5o12000edp7h3fCB67_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200w0z000000nuhjh5172_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200210000000ozjh72F8C_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "80817988": {
+      "hotelId": "80817988",
+      "hotelName": "北京国贸中心桔子水晶酒店",
+      "hotelNameEn": "Crystal Orange Beijing International Trade Center",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 3949,
+      "address": "东三环中路10号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近国贸地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0204p12000903tg403627_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200h120008zgj3ji3DAF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/020111200090i93zc0230_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201f120008zgk8smDFF3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200c120008qar63368C3_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "447616": {
+      "hotelId": "447616",
+      "hotelName": "飘HOME酒店(北京天安门广场前门店)",
+      "hotelNameEn": "Piao Home Inn (Beijing Qianmen Dashilan)",
+      "star": 2,
+      "score": "4.6",
+      "commentCount": 2796,
+      "address": "珠市口西大街韩家胡同17号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天安门广场 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0202t12000kk6powcD26A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/020011200082fnv9y70DB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205d1200082d7fle08B6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205d12000g1uw8uu9D3E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5a12000jp7rp6pEDF2_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "378583": {
+      "hotelId": "378583",
+      "hotelName": "北京中国大饭店",
+      "hotelNameEn": "China World Hotel, Beijing",
+      "star": 5,
+      "score": "4.6",
+      "commentCount": 2884,
+      "address": "建国门外大街1号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近国贸CBD · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6t12000hdx10ysF16B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201i120009dp6drsE4C3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200411000000rcpoj0771_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200w0y000000mlry60630_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204f120009dp6j6tFD70_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "369700": {
+      "hotelId": "369700",
+      "hotelName": "北京丽晶酒店",
+      "hotelNameEn": "Regent Beijing",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 6624,
+      "address": "金宝街99号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近王府井 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc0112000i3or7qb7509_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6512000b0qxqpcAF20_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0223s120009l3zqf351C4_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200c060000001ztsa096E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0912000b0r5j8xDC0D_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1416704": {
+      "hotelId": "1416704",
+      "hotelName": "格林豪泰酒店(北京医科院肿瘤医院潘家园西地铁站店)",
+      "hotelNameEn": "GreenTree Inn (Beijing Cancer Hospital Panjiayuan West Subway Station Hotel)",
+      "star": 2,
+      "score": "4.7",
+      "commentCount": 4300,
+      "address": "劲松7区725号",
+      "zone": "劲松/潘家园地区",
+      "positionDesc": "近潘家园地铁站 · 劲松/潘家园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0204o12000neosebvADDC_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203x120008k05njn5E88_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202b120008k0517gD181_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200d120008k06pkr4A5D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0312000ckc88lyF10D_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "374787": {
+      "hotelId": "374787",
+      "hotelName": "北京新侨饭店",
+      "hotelNameEn": "Beijing Xinqiao Hotel",
+      "star": 4,
+      "score": "4.5",
+      "commentCount": 9779,
+      "address": "崇文门西大街1号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近崇文门地铁站 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0200y120009lnkjx155A0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3u12000ecy54s4F818_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02057120009t6omceC0BE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0225o120008edlmuq3C64_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0226o120008edlqyhA886_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "80949097": {
+      "hotelId": "80949097",
+      "hotelName": "北京天安门王府井步行街亚朵酒店",
+      "hotelNameEn": "Atour Hotel of Beijing Tiananmen Wangfujing Pedestrian Street",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 4575,
+      "address": "王府井大街241号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近王府井 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/020141200091ljm8k952B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5x12000bq82qg8CFBD_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1712000bq83bo8C8C1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202v120009akt1tf9EC2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/020651200091ltul99E8B_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "125467550": {
+      "hotelId": "125467550",
+      "hotelName": "喆啡酒店(北京鸟巢奥体中心店)",
+      "hotelNameEn": "James Joyce Coffetel Hotel (Beijing Niaochao Aotizhongxin)",
+      "star": 3,
+      "score": "4.6",
+      "commentCount": 746,
+      "address": "安翔路安翔里亚奥人家23号楼102",
+      "zone": "鸟巢/奥体中心地区",
+      "positionDesc": "近鸟巢(国家体育场) · 鸟巢/奥体中心",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6r12000j8dazj48273_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6312000i4xkuwjBC11_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0j12000iahgs3dBF47_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6i12000ih8yl0936AA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4w12000j87pfe0D1C9_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "4889269": {
+      "hotelId": "4889269",
+      "hotelName": "北京维景国际大酒店",
+      "hotelNameEn": "Grand Metropark Hotel Beijing",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 6920,
+      "address": "北三环东路2号",
+      "zone": "国展中心地区",
+      "positionDesc": "近中国国际展览中心(朝阳馆) · 国展中心",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0204612000967h4fsAED2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20080q000000g9lha4230_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200c1a0000018mqlk3B56_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202j120008fp08qj30C1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200d050000000s9eh9FCC_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "125245410": {
+      "hotelId": "125245410",
+      "hotelName": "汉庭酒店(北京望京地铁站店)",
+      "hotelNameEn": "HanTing Hotel (Beijing Wangjing Subway Station)",
+      "star": 2,
+      "score": "4.9",
+      "commentCount": 629,
+      "address": "南湖北路南湖中园107号楼1层",
+      "zone": "望京/酒仙桥/798地区",
+      "positionDesc": "近中央美术学院 · 望京/酒仙桥/798",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3p12000hnq73o13839_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204712000hk4mvk9A289_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201p12000hk4n5nd6220_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204f12000hk4qm8u0732_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201512000hk4qf4379F8_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "39518526": {
+      "hotelId": "39518526",
+      "hotelName": "曲水兰亭·遇酒店(北京国贸CBD店)",
+      "hotelNameEn": "Yu Hotel",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 558,
+      "address": "高碑店乡西店村12号楼",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近高碑店地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3z12000q1h27l21480_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200o15000000y16hj8D49_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200415000000xfde3CFA8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0223w12000asurr2p6F37_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20021800000148gih0760_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "78105541": {
+      "hotelId": "78105541",
+      "hotelName": "希岸酒店(北京天安门广场前门步行街店)",
+      "hotelNameEn": "Xana Hotelle Hotel (Beijing Tiananmen Square Qianmen Pedestrian Street)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 4189,
+      "address": "前门大街72号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近前门大街 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0205c120008w3s2uw3FFE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204d120008w3xd0j0812_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02031120008w3xd7wB26C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204q120008w3snhe1E80_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201n120008w9ym8992EE_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "96802513": {
+      "hotelId": "96802513",
+      "hotelName": "一木酒店(北京三元桥燕莎使馆区店)",
+      "hotelNameEn": "Yimore",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 3857,
+      "address": "霄云路35号",
+      "zone": "燕莎/朝阳公园商业区",
+      "positionDesc": "近亮马桥地铁站 · 燕莎/朝阳公园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc0112000atrheoqFE33_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5f12000atr6zrbA98D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1f12000atr5pl37F9A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2412000atrm2bb9C33_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0a12000atrjyfy0A6A_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "24060797": {
+      "hotelId": "24060797",
+      "hotelName": "秋果酒店(北京西站六里桥东地铁站店)",
+      "hotelNameEn": "TRUE GO Hotel (Beijing West Railway Station Liuliqiao East Subway Station)",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 4616,
+      "address": "西三环南路10号1号楼",
+      "zone": "北京西站/丽泽商务区",
+      "positionDesc": "近北京西站 · 北京西站/丽泽商务区",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc7312000odsria2A37C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203w120008ifaw7uC8D9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206w120004s62aas62B6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/22060z000000mohq6E8D8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3w12000llblqi490A0_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "12659788": {
+      "hotelId": "12659788",
+      "hotelName": "北京南锣鼓巷什刹海公园亚朵酒店",
+      "hotelNameEn": "Adot Hotel, Beijing Nanluoguxiang Shi Cha Hai Park",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 2433,
+      "address": "西扬威胡同甲1号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近王府井 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc0p12000cyiaiimAD9F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5h12000cyhyrk85DB2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200b12000000rt87qDA68_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0a12000cyi87riDC41_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3412000cyi8m97FB12_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "109426519": {
+      "hotelId": "109426519",
+      "hotelName": "北京首都机场新国展亚朵酒店",
+      "hotelNameEn": "Atour Hotel Beijing Capital Airport New National Exhibition",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 4006,
+      "address": "天竺大街28号院2幢101内",
+      "zone": "首都机场/新国展地区",
+      "positionDesc": "近国展地铁站 · 首都机场/新国展",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0207112000bfedydrE0F9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1a12000bg9j39lBAD6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6m12000bg9j4e8B0C3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0e12000bg4x4sl60BC_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5312000bg3nbw6386D_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "347312": {
+      "hotelId": "347312",
+      "hotelName": "北京燕莎中心凯宾斯基饭店",
+      "hotelNameEn": "Kempinski Hotel Beijing Yansha Center",
+      "star": 5,
+      "score": "4.6",
+      "commentCount": 5865,
+      "address": "亮马桥路50号",
+      "zone": "燕莎/朝阳公园商业区",
+      "positionDesc": "近亮马河大厦 · 燕莎/朝阳公园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc4r12000qd0j5r34F55_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200p0y000000lsuzy09D3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2h12000ciwrtlp2884_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2e12000ciwvrahD688_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2a12000k1vl4j17D11_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "419993": {
+      "hotelId": "419993",
+      "hotelName": "北京华侨大厦睿世酒店",
+      "hotelNameEn": "Empark Prime Hotel Wangfujing",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 4579,
+      "address": "王府井大街2号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近王府井 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3s12000ae2vqh5A5E1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203h1200099bkz2sDD88_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02030120009b1lyyoE10B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204p120008zgg5at826B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02018120009ww6ug2F795_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "127251647": {
+      "hotelId": "127251647",
+      "hotelName": "北京前门万达颐华酒店",
+      "hotelNameEn": "Wanda Yi, Beijing Qianmen",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 1788,
+      "address": "珠市口东大街19号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天安门广场 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc0e12000jrsbyck6353_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6a12000jr7ca7yFA91_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4612000jrsaoxj37B7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1e12000jrsakf1F49F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6q12000jrsaovvD5C6_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "426113": {
+      "hotelId": "426113",
+      "hotelName": "北京世纪金源大饭店",
+      "hotelNameEn": "Empark Grand Hotel Beijing",
+      "star": 5,
+      "score": "4.8",
+      "commentCount": 9156,
+      "address": "板井路69号",
+      "zone": "西直门/北京展览馆地区",
+      "positionDesc": "近蓝靛厂地铁站 · 西直门/北京展览馆",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/02025120009muvkouDE3F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0r12000b25mpm5C2BA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206412000a29m74q425F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204f120009muu56l92B0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201o12000a4b9s4eC525_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "6410223": {
+      "hotelId": "6410223",
+      "hotelName": "赛特饭店",
+      "hotelNameEn": "Scitech Hotel",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 3173,
+      "address": "建国门外大街22号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近北京站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc1l12000e7x8ztdD920_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02025120008aie5ym9355_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203h120008aicadl96AF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204m120008aigik6854A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02002120008aihnx426DB_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "128692593": {
+      "hotelId": "128692593",
+      "hotelName": "时光漫步S酒店(北京前门天桥艺术中心店)",
+      "hotelNameEn": "Time Walk S Hotel (Beijing Qianmen Tianqiao Performing Arts Center Branch)",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 945,
+      "address": "西经路13号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天安门广场 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0201v12000km587gs65C3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0y12000kp7wg7i9762_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2l12000kp7kxooA505_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204t12000km5dscnECA5_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201k12000km61oeiB8A4_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "385114": {
+      "hotelId": "385114",
+      "hotelName": "北京千禧大酒店",
+      "hotelNameEn": "Grand Millennium Beijing",
+      "star": 5,
+      "score": "4.4",
+      "commentCount": 5761,
+      "address": "东三环中路7号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近国贸CBD · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/200m1e000001fwrt6F0C3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203q120008wekdfkE559_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201g120008wekesdCB11_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204n120008wejwjpC9AF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203b120008wejx8a7563_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "6589045": {
+      "hotelId": "6589045",
+      "hotelName": "北京金融街西单地铁站亚朵酒店",
+      "hotelNameEn": "Atour Hotel Beijing Financial Street Xidan Subway Station",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 3454,
+      "address": "新文化街82号",
+      "zone": "西单/金融街地区",
+      "positionDesc": "近长椿街地铁站 · 西单/金融街",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0205w12000mbtb2p2D4FA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6512000j1su4c03A1F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1112000j1svtkl1ECD_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205012000mbtb2p08950_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205q12000mbs8fpo267A_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "127013344": {
+      "hotelId": "127013344",
+      "hotelName": "SFEEL设计师酒店(北京三里屯太古里团结湖地铁站店)",
+      "hotelNameEn": "SFEEL DESIGN Hotel (Beijing Sanlitun Taikoo Li Tuanjiehu Subway Station)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 1021,
+      "address": "团结湖街道姚家园路东朗团结新里园区21号楼1层",
+      "zone": "燕莎/朝阳公园商业区",
+      "positionDesc": "近三里屯 · 燕莎/朝阳公园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2c12000jwjn5082BEE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1112000jwjje6xA1E7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3412000j1vaj558490_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2t12000j1x641bC066_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0d12000j1xjw409DAC_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "80317809": {
+      "hotelId": "80317809",
+      "hotelName": "维也纳酒店(北京西站丽泽商务区店)",
+      "hotelNameEn": "Vienna Hotel (Beijing West Railway Station Lize Business District)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 2477,
+      "address": "太平桥路华源二里2号",
+      "zone": "北京西站/丽泽商务区",
+      "positionDesc": "近北京西站 · 北京西站/丽泽商务区",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0203w120008y6i6bb74F3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203p120009cg1yzp0CD0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02020120008y6i0pu19D9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02034120008y6i6woA535_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206u120008y6i632F9C6_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1925380": {
+      "hotelId": "1925380",
+      "hotelName": "IU酒店(北京西站丽泽商务区六里桥东地铁站店)",
+      "hotelNameEn": "IU Hotel",
+      "star": 2,
+      "score": "4.7",
+      "commentCount": 5203,
+      "address": "西三环南路6号",
+      "zone": "北京西站/丽泽商务区",
+      "positionDesc": "近北京西站 · 北京西站/丽泽商务区",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3312000lfoc5dr0DD6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0AD30120008wre22dF968_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205d120008aq5cufA31F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02047120008aq4cei97E1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1d12000lei98xa8AB4_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "131310117": {
+      "hotelId": "131310117",
+      "hotelName": "宫•酒店(北京三里屯太古里团结湖地铁站店)",
+      "hotelNameEn": "Gong Hotel (Beijing Sanlitun Taikooli Tuanjiehu Subway Station Branch)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 551,
+      "address": "团结湖中路14号",
+      "zone": "燕莎/朝阳公园商业区",
+      "positionDesc": "近三里屯太古里 · 燕莎/朝阳公园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3j12000oesi7fjCB63_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203s12000nc5v9hf5066_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203512000nc61h8s5779_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3m12000nva93x930A5_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1a12000nyt49stE73C_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1684017": {
+      "hotelId": "1684017",
+      "hotelName": "北京金融街复兴门地铁站亚朵酒店",
+      "hotelNameEn": "Atour Hotel, Fuxingmen Subway Station, Financial Street, Beijing",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 3556,
+      "address": "复兴门内大街160号",
+      "zone": "西单/金融街地区",
+      "positionDesc": "近复兴门地铁站 · 西单/金融街",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/20030z000000mmsky0AB8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/220512000000sjiwo6C02_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200n0z000000mk49r8FD9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/220v12000000ss2esF317_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/220e12000000sjrnpA37D_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "126886599": {
+      "hotelId": "126886599",
+      "hotelName": "北京前门大栅栏亚朵酒店",
+      "hotelNameEn": "Atour Hotel Beijing Qianmen Dashilan",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 1338,
+      "address": "大栅栏西街32号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天安门广场 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0200d12000itplzc14C4B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1g12000j0u9vv5C031_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1412000j0via6h5A01_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205812000itpod7w4859_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201y12000itps0h0FB80_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "427807": {
+      "hotelId": "427807",
+      "hotelName": "北京长富宫饭店",
+      "hotelNameEn": "Hotel New Otani Chang Fu Gong",
+      "star": 5,
+      "score": "4.8",
+      "commentCount": 6263,
+      "address": "建国门外大街26号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近北京站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0201b120009l1qkprFAB6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3912000bzyoal880A0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5v12000bzyssa4C60B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0u12000gb78f8r683A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2g12000gb7hz232440_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "13798999": {
+      "hotelId": "13798999",
+      "hotelName": "秋果酒店(北京华贸店)",
+      "hotelNameEn": "TRUE GO Hotel (Beijing Huamao)",
+      "star": 3,
+      "score": "4.7",
+      "commentCount": 7839,
+      "address": "慈云里甲1号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近四惠地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/020011200083y20ti71B2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0AD0112000ayqrd948ED1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/220h10000000o6gfo4174_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/220f10000000o4yvp6638_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200s0o000000fceuf4349_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1583018": {
+      "hotelId": "1583018",
+      "hotelName": "桔子酒店(北京站广渠门内地铁站店)",
+      "hotelNameEn": "Orange Hotel (Beijing Jianguomen Baiqiao Street)",
+      "star": 3,
+      "score": "4.7",
+      "commentCount": 2003,
+      "address": "白桥大街2号",
+      "zone": "北京站",
+      "positionDesc": "近北京站 · 北京站",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0202v120008724hi183BA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02015120008724cjd14BF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203x12000872453p7164_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203l12000841gtyyD0E1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0222q12000asa5ldp8C6B_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "2231618": {
+      "hotelId": "2231618",
+      "hotelName": "北京东直门亚朵S酒店",
+      "hotelNameEn": "Atour S Hotel (Beijing Dongzhimen)",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 6077,
+      "address": "香河园路左家庄15号",
+      "zone": "国展中心地区",
+      "positionDesc": "近三里屯 · 国展中心",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/200h0r000000hem7x1D5D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20071e000001fxoma515C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200f0v000000jhv7hBA04_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200s1e000001fnzu07BE0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200f1e000001fgworDF03_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "94221555": {
+      "hotelId": "94221555",
+      "hotelName": "北京三里屯国安亚朵S酒店",
+      "hotelNameEn": "Atour S Hotel Beijing Sanlitun Guo'an",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 4048,
+      "address": "呼家楼街道关东店北街1号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近东大桥地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/02011120009g76bt72734_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205o120009g57zgsB097_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02006120009g57zfaE277_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205i120009qsi7u92CB5_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200c120009qrlm4b2406_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1522020": {
+      "hotelId": "1522020",
+      "hotelName": "全季酒店(北京建国门白桥大街店)",
+      "hotelNameEn": "JI Hotel (Beijing Jianguomen Baiqiao Street)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 2111,
+      "address": "白桥大街2号",
+      "zone": "北京站",
+      "positionDesc": "近北京站 · 北京站",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/02022120008ysv40f250F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02069120008b4li8q1761_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206u12000849pqsc5301_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205d12000836iq440FE2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/020421200086dm7alE269_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "114786881": {
+      "hotelId": "114786881",
+      "hotelName": "麗枫酒店(北京劲松潘家园地铁站店)",
+      "hotelNameEn": "Lavande Hotel(Beijing Jingsong  Panjiayuan Subway Station)",
+      "star": 3,
+      "score": "4.7",
+      "commentCount": 3437,
+      "address": "松榆南路50号6号楼",
+      "zone": "劲松/潘家园地区",
+      "positionDesc": "近潘家园地铁站 · 劲松/潘家园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc5112000hbnlsefBAC3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3t12000hcrdes73292_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6612000hcrcqzy9578_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1c12000hcrdvo2A344_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2z12000ka8qo8uFEE3_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "73689863": {
+      "hotelId": "73689863",
+      "hotelName": "京玺酒店(北京国贸SKP店)",
+      "hotelNameEn": "RIGHT Hotel (Beijing Guomao SKP Center)",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 4697,
+      "address": "延静西里甲7号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近金台路地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0202y120008l6djnv5AB3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204f120008l6jfag9E71_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203f120008l6jau1B901_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203v120008l6ke1uAEE2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02025120008l6eigb6727_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1286148": {
+      "hotelId": "1286148",
+      "hotelName": "北京索菲特大酒店",
+      "hotelNameEn": "Sofitel Beijing Central",
+      "star": 5,
+      "score": "4.6",
+      "commentCount": 12024,
+      "address": "建国门南大街2号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近北京站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc4712000j13r0ucD9CA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0220x12000c40oy5xAE43_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202j120009cc5t3z8BF6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0225u120008el8brkBD12_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0r12000dfy00gd8B8C_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "80920781": {
+      "hotelId": "80920781",
+      "hotelName": "北京远航国际酒店(首都机场新国展店)",
+      "hotelNameEn": "VOYAGE INTERNATIONAL HOTEL (Capital Airport New National Exhibition Store)",
+      "star": 4,
+      "score": "4.9",
+      "commentCount": 21050,
+      "address": "天竺地区府前二街1号",
+      "zone": "首都机场/新国展地区",
+      "positionDesc": "近北京首都国际机场 · 首都机场/新国展",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0201f120008zf5bf9958C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6c12000babm0onC822_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3212000ba4xd0y29B6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1o12000ba58g7bBB29_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6412000ba54xff66A7_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "76380234": {
+      "hotelId": "76380234",
+      "hotelName": "北京安贞地坛亚朵酒店",
+      "hotelNameEn": "Atour Hotel Beijing Anzhenditan",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 3263,
+      "address": "安外大街甘水桥甲一号",
+      "zone": "马甸/安贞地区",
+      "positionDesc": "近安贞桥地铁站 · 马甸/安贞",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3j12000qpx50ujE748_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202x120008q3529tE6F6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200t120008q35qcv808B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205s120008q0dj3z77A7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205c120008q0c4wi785F_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "115694352": {
+      "hotelId": "115694352",
+      "hotelName": "北京南站右安门桥亚朵酒店",
+      "hotelNameEn": "Atour Hotel Youanmenqiao Beijing South Railway Station",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 5812,
+      "address": "东滨河路10号",
+      "zone": "永定门/南站/大红门/南苑地区",
+      "positionDesc": "近景风门地铁站 · 永定门/南站/大红门/南苑",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0205m12000ctnsbl408D8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1r12000cv3m4dkEAB7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3812000cv3lsly6B4F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205s12000ctw979x278B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203u12000ctw9xr6CB0F_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "54695937": {
+      "hotelId": "54695937",
+      "hotelName": "北京朝阳三元桥亚朵X酒店",
+      "hotelNameEn": "Atour X Hotel, Sanyuanqiao, Chaoyang District, Beijing",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 5935,
+      "address": "新源街6号",
+      "zone": "燕莎/朝阳公园商业区",
+      "positionDesc": "近三里屯 · 燕莎/朝阳公园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6w12000bilgy2kD669_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200c120009246pl3891A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203k120009246ylvDDDE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205p12000922vkqeAB30_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200b12000922vq3f8914_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1836273": {
+      "hotelId": "1836273",
+      "hotelName": "北京崇文门桔子水晶酒店",
+      "hotelNameEn": "Crystal Orange Beijing Chongwenmen",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 8162,
+      "address": "崇文门外大街114号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近磁器口地铁站 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0204p12000a9zefeyF083_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205f120008tmjv02E747_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/020211200094ojb79FF58_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200q12000a9zfplpEAE9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0207012000a9zey0b7699_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "608516": {
+      "hotelId": "608516",
+      "hotelName": "北京三元桥CitiGO欢阁酒店",
+      "hotelNameEn": "CitiGO Hotel Sanyuanqiao Beijing",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 13019,
+      "address": "曙光西里甲5号17座",
+      "zone": "国展中心地区",
+      "positionDesc": "近三元桥地铁站 · 国展中心",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc3y12000c2ukniw8AAB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203u120008xrnxh1DC5C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202r120008xrq35yDAC2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/2004160000010p6d71538_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200a1c000001d88za3EB5_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "80851223": {
+      "hotelId": "80851223",
+      "hotelName": "北京国贸CBD亚朵S酒店xFunsCenter",
+      "hotelNameEn": "Atour S Hotel x FunsCenter Beijing Guomao CBD",
+      "star": 4,
+      "score": "4.6",
+      "commentCount": 2980,
+      "address": "西大望路甲2号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近大望路地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0204m120009ysh5j8E316_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202e1200090frl2l6F89_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203p1200098wg7wiDDEA_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204i1200090gckof3F4F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200j1200098wemrrC691_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "54526617": {
+      "hotelId": "54526617",
+      "hotelName": "云郦酒店(北京朝阳公园国贸商务区店)",
+      "hotelNameEn": "Yunli Hotel (Beijing Chaoyang Park Guomao Business District)",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 3867,
+      "address": "八里庄北里87号京师音乐广场",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近十里堡地铁站 · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc4h12000ayo7qzn70C7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0e12000aw3kuks4B57_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1o12000aw3kn48D61B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1112000aw41vg59124_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1312000aym2lbt6E04_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "125299105": {
+      "hotelId": "125299105",
+      "hotelName": "北京远航花园酒店(北京大兴国际机场店)",
+      "hotelNameEn": "Beijing Voyage Garden Hotel(Beijing Daxing International Airport Store)",
+      "star": 4,
+      "score": "4.9",
+      "commentCount": 6187,
+      "address": "航科街3号教育科研基地A2号楼",
+      "zone": "大兴北京新机场地区",
+      "positionDesc": "近北京大兴国际机场 · 大兴机场",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2u12000hsmlctqA3AF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6l12000hmztyy567C6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2012000hmzsrli93E7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204d12000hm9fbi71D7E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3g12000qc71zex178E_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "6841209": {
+      "hotelId": "6841209",
+      "hotelName": "全季酒店(北京传媒大学双桥地铁站店)",
+      "hotelNameEn": "JI Hotel (Beijing Communication University of China Shuangqiao Subway Station)",
+      "star": 3,
+      "score": "4.7",
+      "commentCount": 2246,
+      "address": "双桥路甲1号",
+      "zone": "传媒大学/管庄地区",
+      "positionDesc": "近双桥地铁站 · 传媒大学/管庄",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc0k12000qnj3v2b83E8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200a1e000001ey4rt0E60_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200b1e000001ez73z4A04_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200e1e000001ezjywE936_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20061e000001exf9w13AF_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "393315": {
+      "hotelId": "393315",
+      "hotelName": "北京丽思卡尔顿酒店(华贸中心)",
+      "hotelNameEn": "The Ritz-Carlton Beijing",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 3871,
+      "address": "华贸中心建国路甲83号",
+      "zone": "国贸CBD/朝阳大悦城",
+      "positionDesc": "近北京SKP · 国贸CBD/朝阳大悦城",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/02061120008ha36jg518F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3g12000asqqn7i6BB4_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20031a0000018g4y6F85D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0223212000a64e4h99B01_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2i12000b618b49E718_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "44461848": {
+      "hotelId": "44461848",
+      "hotelName": "秋果S酒店(北京新国展首都机场店)",
+      "hotelNameEn": "TRUE GO S Hotel (Beijing New International Exhibition Center Capital Airport)",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 9203,
+      "address": "天竺中街3号5幢、6幢",
+      "zone": "首都机场/新国展地区",
+      "positionDesc": "近北京首都国际机场 · 首都机场/新国展",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc1112000jsjq63m637F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4f12000dbdmrok2B99_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200h160000010qzyf5A96_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200b160000010rt16491C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/2002160000010whik2648_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "2299175": {
+      "hotelId": "2299175",
+      "hotelName": "富润·璟韵酒店(北京前门大栅栏店)",
+      "hotelNameEn": "Furun Jingyun Hotel (Beijing Qianmen Dashilan)",
+      "star": 2,
+      "score": "4.7",
+      "commentCount": 1653,
+      "address": "杨梅竹斜街104号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天安门广场 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc7112000onijz3iB366_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3e12000bysgpuc5FB0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6r12000byshasn5210_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3l12000byshm5e0E3F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5x12000bysi8xs0423_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "91306551": {
+      "hotelId": "91306551",
+      "hotelName": "北京鼓楼后海亚朵酒店",
+      "hotelNameEn": "Beijing Gulou Houhai Atour Hotel",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 2022,
+      "address": "千福巷12号",
+      "zone": "后海/南锣鼓巷地区",
+      "positionDesc": "近南锣鼓巷 · 后海/南锣鼓巷",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0206e120009hez0qw961B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4o12000c1gpybj6F81_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02019120009hf4zoqCDE6_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200a120009hezd0u01C3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200k120009hezsuqB737_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "7690955": {
+      "hotelId": "7690955",
+      "hotelName": "北京总部基地南四环西路亚朵酒店",
+      "hotelNameEn": "Yaduo Hotel, South Fourth Ring West Road, Beijing Headquarters Base",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 3106,
+      "address": "南四环西路188号总部基地二区12号楼",
+      "zone": "总部基地/丰台体育中心/南宫地区",
+      "positionDesc": "近丰台科技园地铁站 · 总部基地/丰台/南宫",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6y12000bomr01aCF1B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20031b000001baq7q7C13_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200j1b000001b8ikv7FAF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20090g0000007qzzi7150_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200t0g0000007qq1tEA0A_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "9215536": {
+      "hotelId": "9215536",
+      "hotelName": "北京泛太平洋酒店",
+      "hotelNameEn": "Pan Pacific Beijing",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 4816,
+      "address": "华远街2号",
+      "zone": "西单/金融街地区",
+      "positionDesc": "近金融街 · 西单/金融街",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2612000ci1nf86278D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02069120009mharp53D6C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20020n000000ekt8t7F7F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5812000cl9sy5t077B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1q12000cf8j8zc9305_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "67256577": {
+      "hotelId": "67256577",
+      "hotelName": "北京酒仙桥798艺术区亚朵X酒店",
+      "hotelNameEn": "Atour X Hotel (798 Art Zone, Jiuxianqiao, Beijing)",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 2547,
+      "address": "酒仙桥路13号151号楼A座1-4层",
+      "zone": "望京/酒仙桥/798地区",
+      "positionDesc": "近798艺术区 · 望京/酒仙桥/798",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc4m12000ctyjhynF9D0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1312000crmlfleFDAD_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3812000crmqmn6696F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2w12000crmw7hu5BE0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2e12000iudefwrC0FE_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "128152847": {
+      "hotelId": "128152847",
+      "hotelName": "仟那酒店(后海鼓楼大街地铁站店)",
+      "hotelNameEn": "QIANNA HOTEL (Houhai Gulou Street Subway Station Branch)",
+      "star": 3,
+      "score": "4.7",
+      "commentCount": 933,
+      "address": "西绦胡同15号",
+      "zone": "后海/南锣鼓巷地区",
+      "positionDesc": "近鼓楼大街地铁站 · 后海/南锣鼓巷",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2z12000ki1zamoE7FE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203r12000k35epusC419_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3b12000k63bjtqD834_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2t12000k63eujbCAD1_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201d12000k5ws00m88B4_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "76415648": {
+      "hotelId": "76415648",
+      "hotelName": "北京天坛桔子水晶酒店",
+      "hotelNameEn": "Crystal Orange Beijing Tiantan",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 5017,
+      "address": "安乐林路10号13幢",
+      "zone": "永定门/南站/大红门/南苑地区",
+      "positionDesc": "近景泰地铁站 · 永定门/南站/大红门/南苑",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc1d12000joywfho2507_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206q120008phw80k7F18_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0202k120008phwv7n317D_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205x120008pxiub69272_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201u120008phhdbl77CE_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "119060584": {
+      "hotelId": "119060584",
+      "hotelName": "北京南站洋桥桔子水晶酒店",
+      "hotelNameEn": "Crystal Orange Beijing South Railway Station Yangqiao",
+      "star": 4,
+      "score": "4.9",
+      "commentCount": 2165,
+      "address": "马家堡东路71号立业大厦1层",
+      "zone": "永定门/南站/大红门/南苑地区",
+      "positionDesc": "近北京南站 · 永定门/南站/大红门/南苑",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc4212000dtfvynxB9CF_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc1e12000dtik7deF844_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3u12000dtikceoEC04_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5v12000dti7a1e03C8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3a12000dti6wds7DD3_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "43666615": {
+      "hotelId": "43666615",
+      "hotelName": "麗枫酒店(北京天安门广场王府井大街店)",
+      "hotelNameEn": "Lavande Hotel (Beijing Tiananmen Square Wangfujing Street Branch)",
+      "star": 3,
+      "score": "4.6",
+      "commentCount": 6354,
+      "address": "王府井大街利生大厦201号4层至5层",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近王府井 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc0b12000bnhtlx209C7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2812000bni2u6v6D2C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200u180000014hddr5833_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200o1d000001elj5yD47E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200b180000014jxdlD332_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1526886": {
+      "hotelId": "1526886",
+      "hotelName": "喆啡酒店(北京天安门广场前门大街地铁站店)",
+      "hotelNameEn": "James Joyce Coffetel Hotel (Beijing Tiananmen Square Qianmen Street Subway Station)",
+      "star": 3,
+      "score": "4.5",
+      "commentCount": 2072,
+      "address": "前门珠市口粮食店街39号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近前门大街 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/200b15000000xkb1n574B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200514000000wc5i29B66_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200a14000000waz5z01C3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200q14000000x42jtD410_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200n1b000001b7b541B7F_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "457215": {
+      "hotelId": "457215",
+      "hotelName": "北京天安门故宫宝欐酒店",
+      "hotelNameEn": "Bolly Wood Hotel(Beijing Wangfujing Street Palace Museum)",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 4178,
+      "address": "东四南大街189号",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近北京协和医院(东单院区) · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2912000ky450jq8D7C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205b120008tw7am785DE_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02003120008tw7rn15267_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204r120008tw45pzA96C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc4p12000p8aguooF83A_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "427952": {
+      "hotelId": "427952",
+      "hotelName": "北京金隅喜来登大酒店",
+      "hotelNameEn": "Sheraton Grand Beijing Dongcheng Hotel",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 2478,
+      "address": "北三环东路36号",
+      "zone": "马甸/安贞地区",
+      "positionDesc": "近地坛公园 · 马甸/安贞",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/02029120008bgbz3x1DFD_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0222b12000ajfq0ip8415_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20020h00000092fgqD22F_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0226e120008egzkhiB6BC_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0225x120008egzjk0B972_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "72922538": {
+      "hotelId": "72922538",
+      "hotelName": "秋果酒店(北京工体三里屯太古里店)",
+      "hotelNameEn": "TRUE GO Hotel (Beijing Workers' Stadium Sanlitun Taikoo Li)",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 6001,
+      "address": "工人体育场北路4号68号楼",
+      "zone": "三里屯/工体/东直门地区",
+      "positionDesc": "近三里屯SOHO · 三里屯/工体/东直门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0202j120008ij7pkv9A5C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02057120008ijumn32853_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204v120008ijwe597025_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205o120008ij92365E4E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205a120008ijpgf08AC3_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "108600314": {
+      "hotelId": "108600314",
+      "hotelName": "北京大兴机场亚朵X酒店",
+      "hotelNameEn": "Atour X Hotel ,Daxing Airport Wildlife Park ，Beijing",
+      "star": 3,
+      "score": "4.8",
+      "commentCount": 2019,
+      "address": "祥和街48号院189号楼",
+      "zone": "大兴北京新机场地区",
+      "positionDesc": "近北京野生动物园 · 大兴机场",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6v12000ct02303B5AC_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc5312000cswvjq4B059_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2912000cswweuyB005_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6q12000ct020j9F4E4_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6w12000ct02e9iCCD1_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "61134552": {
+      "hotelId": "61134552",
+      "hotelName": "北京天坛漫心酒店",
+      "hotelNameEn": "Manxin Hotel Beijing Temple of Heaven",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 4179,
+      "address": "天坛东路76-1号",
+      "zone": "前门/天坛公园/崇文门",
+      "positionDesc": "近天坛公园 · 前门/天坛公园/崇文门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/200h1g000001h2xga3C53_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200k1f000001gxfum5B76_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200q1f000001gujsj3F59_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20041f000001gs98kCE52_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/20041g000001h7dq675EC_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "1379329": {
+      "hotelId": "1379329",
+      "hotelName": "秋果酒店(北京新国展首都机场店)",
+      "hotelNameEn": "TRUE GO Hotel (Beijing New International Exhibition Center Capital Airport)",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 5404,
+      "address": "天竺中街2号",
+      "zone": "首都机场/新国展地区",
+      "positionDesc": "近北京首都国际机场 · 首都机场/新国展",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc2412000o679f7w5AE4_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204j120008t5d4u42C4C_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0205s120008t5ckvn603E_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc6412000dcrhlluE672_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2n12000jsrtjovD308_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "436887": {
+      "hotelId": "436887",
+      "hotelName": "北京天安门逸扉酒店",
+      "hotelNameEn": "UrCove by HYATT Beijing Forbidden City",
+      "star": 4,
+      "score": "4.5",
+      "commentCount": 3613,
+      "address": "南河沿大街华龙街天安大厦A座",
+      "zone": "天安门/王府井地区",
+      "positionDesc": "近天安门广场 · 天安门/王府井",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc6512000dctj681ECC2_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc0312000adznx3n5169_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc2w12000ayzwld0DF1B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc3u12000az08nyj9DC9_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/1mc7312000aum6irw20AC_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "763321": {
+      "hotelId": "763321",
+      "hotelName": "北京劲松地铁站亚朵酒店",
+      "hotelNameEn": "Atour Hotel Beiijng Guomao Jinsong Subway Station",
+      "star": 4,
+      "score": "4.7",
+      "commentCount": 2392,
+      "address": "潘家园东里18号",
+      "zone": "劲松/潘家园地区",
+      "positionDesc": "近劲松地铁站 · 劲松/潘家园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/0204o12000a266brk7BA7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0AD2r12000azcah9l28FB_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200u11000000qo3a4AE4B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200k11000000qsb5663B7_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/200j11000000qnmy354D2_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "94084379": {
+      "hotelId": "94084379",
+      "hotelName": "北京西大望路亚朵酒店",
+      "hotelNameEn": "Atour Hotel WestDawang Road International Trade  Beijing",
+      "star": 4,
+      "score": "4.8",
+      "commentCount": 1719,
+      "address": "西大望路27号144号楼",
+      "zone": "劲松/潘家园地区",
+      "positionDesc": "近平乐园地铁站 · 劲松/潘家园",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/02026120009hety5o4AD0_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203k120009hevbzj703A_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206q120009hev86pC7D8_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0203v120009heu4qtDB72_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0206p120009hetyze6091_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    },
+    "5470464": {
+      "hotelId": "5470464",
+      "hotelName": "北京三里屯CHAO酒店",
+      "hotelNameEn": "CHAO Sanlitun Beijing",
+      "star": 5,
+      "score": "4.7",
+      "commentCount": 2906,
+      "address": "工人体育场东路4号",
+      "zone": "三里屯/工体/东直门地区",
+      "positionDesc": "近工人体育场地铁站 · 三里屯/工体/东直门",
+      "images": [
+        "https://dimg04.c-ctrip.com/images/1mc0512000cvd7y8qA502_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0204v120008xnooldCEA3_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0201n120008xnotg89154_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/0200l120008xp8avx680B_R_600_600_R5_D.jpg_.webp",
+        "https://dimg04.c-ctrip.com/images/02017120008xp78xnCC8A_R_600_600_R5_D.jpg_.webp"
+      ],
+      "isAdHotel": false
+    }
+  }
+}
